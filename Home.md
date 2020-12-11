@@ -1,3 +1,4 @@
-Welcome to the RDrugTrajectory wiki!
+Welcome to the **rdrugtrajectory** wiki!
 
-The code is in a pre-release alpha stage but we aim to release an alpha-release soon. This Wiki will host the API.
+# Releases
+<a href="https://github.com/acnash/RDrugTrajectory/releases/tag/v0.2.0-alpha">v0.2.0-alpha</a>
